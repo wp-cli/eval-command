@@ -38,6 +38,10 @@ class EvalFile_Command extends WP_CLI_Command {
 	 *
 	 *     # Execute file after the 'init' hook.
 	 *     $ wp eval-file my-code.php --hook=init
+	 *
+	 * @param non-empty-list<string>                                              $args       Positional arguments.
+	 * @param array{'skip-wordpress'?: bool, 'use-include'?: bool, hook?: string} $assoc_args Associative arguments.
+	 * @return void
 	 */
 	public function __invoke( $args, $assoc_args ) {
 		$file = array_shift( $args );

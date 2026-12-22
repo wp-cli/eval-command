@@ -36,6 +36,10 @@ class Eval_Command extends WP_CLI_Command {
 	 *     Current user: admin
 	 *
 	 * @when before_wp_load
+	 *
+	 * @param array{0: string}                               $args       Positional arguments.
+	 * @param array{'skip-wordpress'?: bool, hook?: string} $assoc_args Associative arguments.
+	 * @return void
 	 */
 	public function __invoke( $args, $assoc_args ) {
 
