@@ -328,7 +328,7 @@ Feature: Evaluating PHP code and files.
 
   Scenario: Eval-file only removes the shebang line at the start of the file
     Given an empty directory
-    And a script.php file:
+    And a script.sh file:
       """
       #!/usr/bin/env wp
       <?php
@@ -338,7 +338,7 @@ Feature: Evaluating PHP code and files.
       echo PHP_EOL, __LINE__;
       """
 
-    When I run `wp eval-file script.php --skip-wordpress`
+    When I run `wp eval-file script.sh --skip-wordpress`
     Then STDOUT should contain:
       """
       #!not a shebang
